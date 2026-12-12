@@ -3,15 +3,18 @@ echo "**************************************************"
 echo " Setting up TDD/BDD Final Project Environment"
 echo "**************************************************"
 
-echo "*** Installing Node.js 18 and npm"
+# ///////////////////////////////////////////////////////////////////
+# Comente esta parte ya que instala node version 18 y en el ambiente se tiene el 20
+#echo "*** Installing Node.js 18 and npm"
 # Update package lists
-sudo apt-get update
+#sudo apt-get update
 
 # Install NodeSource Node.js 18.x repository
-curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+#curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
 
 # Install Node.js
-sudo apt-get install -y nodejs
+#sudo apt-get install -y nodejs
+#//////////////////////////////////////////////////////////////////////////////////////////
 
 echo "*** Checking Node.js and npm versions..."
 node --version
